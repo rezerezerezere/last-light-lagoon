@@ -1,5 +1,11 @@
 # Last Light Lagoon
 
+[![make.fun competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![live rank](https://make.fun/badge/best-fishing-game-20261213-1200/rezerezerezere/last-light-lagoon/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![live reward](https://make.fun/badge/best-fishing-game-20261213-1200/rezerezerezere/last-light-lagoon/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
+Entered in the make.fun bounty [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200).
+
 A small fishing game set on a wooden dock at sunset. You cast into the lagoon,
 wait for a bite, fight the fish on a tension line, and sell the day's catch
 into better rods and bait before the light runs out.
